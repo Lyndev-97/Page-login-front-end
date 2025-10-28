@@ -1,0 +1,88 @@
+ <body>
+  <div class="glass-container">
+    <h2>Sign in and start today!</h2>
+    <form [formGroup]="signupForm" (ngSubmit)="onSubmit()">
+      <div class="input-group">
+        <label class="tags">Your name</label>
+          <input type="text" [formControl]="signupForm.controls.name">
+      </div>
+
+      <div class="input-group">
+        <label class="tags">Email</label>
+        <input type="email" formControlName="email">
+      </div>
+
+      <div class="input-group">
+        <label class="tags">Your Password</label>
+        <input type="password" formControlName="password">
+      </div>
+
+      <div class="input-group">
+        <label class="tags">Confirm Your Password</label>
+        <input type="password" formControlName="passwordConfirm">
+      </div>
+
+      <button type="submit" class="signup-btn">Signup Now</button>
+      <span>OR</span>
+       <button type="submit" class="login-btn" (click)=" navigate()">Login Now</button>
+      
+    </form>
+
+    <div>
+      <img src="/assets/svg/logo.png" alt="logo">
+    </div>
+
+  </div>
+</body>
+<!--
+<app-default-login-layout
+  title="Sign in and start today!"
+  primaryBtnText="Signup Now"
+  secondaryBtnText="Login Now"
+  (submit)="submit()"
+  (navidate)="navigate()"
+  [disablePrimaryBtn]="!signupForm.valid"
+>
+  <form [formGroup]="signupForm">
+    <app-primary-input
+      formControlName="name"
+      inputName="name"
+      type="text"
+      label="Your Name"
+      placeHolder="Joaozinho"
+    >
+      <img src="assets/svg/email-icon.svg" />
+    </app-primary-input>
+
+    <app-primary-input
+      formControlName="email"
+      inputName="email"
+      type="email"
+      label="Email"
+      placeHolder="joao@gmail.com"
+    >
+      <img src="assets/svg/email-icon.svg" />
+    </app-primary-input>
+
+    <app-primary-input
+      formControlName="password"
+      inputName="password"
+      type="password"
+      label="Your password"
+      placeHolder=""
+    >
+      <img src="assets/svg/password-icon.svg" />
+    </app-primary-input>
+
+    <app-primary-input
+      formControlName="passwordConfirm"
+      inputName="passwordConfirm"
+      type="password"
+      label="Confirm your password"
+      placeHolder=""
+    >
+      <img src="assets/svg/password-icon.svg" />
+    </app-primary-input>
+  </form>
+</app-default-login-layout>
+ -->
